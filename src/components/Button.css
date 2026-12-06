@@ -1,0 +1,37 @@
+
+.calc-button {
+    min-width: 0;
+    min-height: 55px;
+    border: 1px solid #4a5667;
+    border-radius: 10px;
+    background: #80878e;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.calc-button.operator-button {
+    background: #1e3b63;
+    color: #53dd34;
+    font-weight: bold;
+}
+
+.calc-button.clear-button {
+    background: #e11515;
+    border-color: #170e14;
+    font-weight: bold;
+}
+
+.calc-button.equals-button {
+    background: #6edf17;
+    border-color: #151211;
+    color: #111417;
+    font-weight: bold;
+}
+
+.calc-button.delete-button {
+    background: #e3950f;
+    color: #bdc7d5;
+    font-size: 14px;
+}
+
